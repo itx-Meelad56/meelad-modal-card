@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal Project</title>
+    <style>
+        body {
+            background-image: url(./background\ img.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 97.5vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-position: center;
+        }
+
+        h2 {
+            display: inline-block;
+            background: linear-gradient(90deg, #007BFF, #00D4FF);
+            color: #fff;
+            padding: 12px 25px;
+            font-size: 26px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: default;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-bottom: 20px;
+        }
+
+        h2:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal {
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: -800px;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            transition: top 0.5s;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            margin: 10% auto 0 auto;
+            padding: 20px;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+       .modal-content img {
+        width: 120px;
+        border-radius: 50px;
+        height: 140px;
+       }
+        .close {
+            color: #aaa;
+            float: right;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 id="openModal">About Me</h2>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <img src="https://scontent.fkhi2-3.fna.fbcdn.net/v/t39.30808-6/480257820_1160237995596099_2879199740307188390_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFd928AuUC7K7gijyqmr03Uew6hRwL8cXp7DqFHAvxxevF4JoBxWAebM7M7ugjB4AKNWanmL3_ImbdNKHNFo-1Z&_nc_ohc=j2y66daXdVIQ7kNvwFkokug&_nc_oc=AdlxMB-jsX_Mu21OqRagjPD56ekFOBMTdbFcGoCXdF3UTbDAsmcyZhS8oiHdJkpyi3g&_nc_zt=23&_nc_ht=scontent.fkhi2-3.fna&_nc_gid=mHJmxorRCpawsIbbvJ37AQ&oh=00_Afi0WXqyk2JDY24qs-v9z-400YsgOrFGDNpQgp04pPxarw&oe=691BC9CA">
+            <span class="close">&times;</span>
+            <h1>Meelad Raza</h1>
+            <p><strong>Frontend Developer</strong></p>
+            <p>I’m a passionate Frontend Developer focused on building clean, responsive, and user-friendly web
+                experiences. I love turning ideas into interactive websites and always keep learning modern web
+                technologies.</p>
+            <p>Skills: HTML, CSS, JavaScript, React, Git & GitHub</p>
+        </div>
+    </div>
+    <script src="add.js"></script>
+</body>
+
+</html>
